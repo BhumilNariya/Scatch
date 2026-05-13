@@ -1,0 +1,6 @@
+Naming Convention Comparison (Example: "hello world")
+Camel Case: helloWorld (Common: JS, Java, C++)
+Pascal Case: HelloWorld (Common: C#, Java classes)
+Snake Case: hello_world (Common: Python, SQL)
+Kebab Case: hello-world (Common: HTML, CSS, URL paths)
+Screaming Snake: HELLO_WORLD (Common: Constants)
